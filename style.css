@@ -1,0 +1,176 @@
+.bar ul li a{
+    text-decoration: none;
+}
+.bar ul li a:hover{
+    color: gray!important;
+    border-bottom: 1px solid darkgoldenrod;
+}
+.tx-1 b{
+    font-size: 60px;
+}
+.color{
+    /* border: 1px solid yellow; */
+    width: 60px;
+    background: goldenrod;
+}
+.bt-x{
+    /* border: 1px solid blue; */
+    height: 63vh;
+}
+.big{
+    font-size: 49px;
+}
+.star button{
+    background: yellow;
+}
+.tx-box{
+    height: 55vh;
+    background: rgb(220, 210, 210);
+}
+.bok{
+    background: yellow;
+}
+.tx-box img{
+    width: 700px;
+    height: 100%;
+}
+.t-x2{
+    width: 700px;
+}
+.spec{
+    justify-items: center;
+}
+.spec1{
+    /* border: 1px solid green; */
+    width: 24%;
+    height: 400px;
+    background-image:url(image/spec3.jpg) ;
+    background-size: cover;
+}
+.spec2{
+    /* border: 1px solid green; */
+    width: 24%;
+    height: 400px;
+    background-image:url(image/spec2.jpg) ;
+    background-size: cover;
+}
+.spec3{
+    /* border: 1px solid green; */
+    width: 24%;
+    height: 400px;
+    background-image:url(image/spec1.jpg) ;
+    background-size: cover;
+}
+.spec4{
+    /* border: 1px solid green; */
+    width: 24%;
+    height: 400px;
+    background-image:url(image/spec4.jpg) ;
+    background-size: cover;
+}
+.spec5{
+    /* border: 1px solid green; */
+    width: 24%;
+    height: 400px;
+    background-image:url(image/spec5.jpg) ;
+    background-size: cover;
+}
+.spec6{
+    /* border: 1px solid green; */
+    width: 24%;
+    height: 400px;
+    background-image:url(image/spec6.jpg) ;
+    background-size: cover;
+}
+.spec7{
+    /* border: 1px solid green; */
+    width: 24%;
+    height: 400px;
+    background-image:url(image/spec7.jpg) ;
+    background-size: cover;
+}
+.spec8{
+    /* border: 1px solid green; */
+    width: 24%;
+    height: 400px;
+    background-image:url(image/spec8.jpg) ;
+    background-size: cover;
+}
+.name{
+    /* border: 1px solid blue; */
+    width: 100%;
+    height: 120px;
+    background: rgba(0, 0, 0, 0.8);
+}
+.choose{
+    /* border: 1px solid red; */
+    height: 230vh;
+}
+.yello{
+    height: 70%;
+    background: goldenrod;
+}
+.bix{
+    border: 1px solid;
+    height: 450px;
+}
+.bix ul li i{
+    border: 1px solid black;
+    width: fit-content;
+    height: fit-content;
+}
+.spec-9 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.mini-box img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: top;
+}
+.bd{
+    height: 150vh;
+}
+.info{
+    /* border: 1px solid red; */
+    height: 650px;
+}
+.inf{
+    width: 100%;
+    height: 80%;
+}
+
+.GL button{
+    background: goldenrod;
+}
+.serv-spec{
+    height: 55vh;
+}
+.end{
+    background: rgb(251, 191, 38);
+}
+.dig i{
+    border: 1px solid;
+    width: fit-content;
+    height: fit-content;
+}
+.boks{
+    width: 24%;
+    height: 300px;
+}
+.boks img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+.wat img{
+    /* border: 1px solid white; */
+    width: 80px;
+    height: 80px;
+}
+.mes i{
+    font-size: 55px;
+}
